@@ -1,8 +1,12 @@
-# My Launcher Downloads
+# Shader Launcher Downloads
 
-A small static download site for a Windows (`.exe`) Minecraft launcher. The page uses a CSS-drawn block landscape and has no build step or runtime dependencies.
+A small static download site for Shader Launcher, a Windows (`.exe`) Minecraft launcher. The page uses a CSS-drawn block landscape and has no build step or runtime dependencies.
 
-## Add a launcher version
+## Published version
+
+Version **2.0** is available as a Windows x64 installer in the [v2.0 GitHub Release](https://github.com/ER00R210/minecraft-launcher-downloads/releases/tag/v2.0). The download page reads its version list from `downloads.json`.
+
+## Add another version
 
 1. Create a GitHub Release in this repository and attach the launcher's `.exe` file to it. This keeps large installer files out of the website source.
 2. Copy the download URL for the release asset.
@@ -12,16 +16,16 @@ A small static download site for a Windows (`.exe`) Minecraft launcher. The page
 {
   "releases": [
     {
-      "version": "1.0.0",
-      "date": "2027-01-01",
-      "url": "https://github.com/ER00R210/minecraft-launcher-downloads/releases/download/v1.0.0/YourLauncher.exe",
-      "notes": "First release"
+      "version": "2.1",
+      "date": "2027-02-01",
+      "url": "https://github.com/ER00R210/minecraft-launcher-downloads/releases/download/v2.1/YourLauncher.exe",
+      "notes": "What's new in this version"
     }
   ]
 }
 ```
 
-Add more entries to offer more versions. The first entry is selected by default. The page only enables downloads with an `http` or `https` URL.
+Keep the newest version first; it is selected by default. The page only enables downloads with an `http` or `https` URL.
 
 ## Publish the site
 
