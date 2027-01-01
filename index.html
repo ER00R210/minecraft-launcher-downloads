@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101a19">
+    <meta name="description" content="Choose a version and download the launcher for your next adventure.">
+    <title>My Launcher — Downloads</title>
+    <link rel="stylesheet" href="./styles.css">
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <div class="world-scene" aria-hidden="true">
+      <div class="sun"></div>
+      <div class="cloud cloud-one"></div>
+      <div class="cloud cloud-two"></div>
+      <div class="mountain mountain-back"></div>
+      <div class="mountain mountain-front"></div>
+      <div class="terrain"><span></span><span></span><span></span><span></span><span></span></div>
+    </div>
+
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="My Launcher home">
+        <span class="brand-cube" aria-hidden="true"><i></i></span>
+        <span>MY LAUNCHER</span>
+      </a>
+      <a class="top-link" href="#versions">Versions <span aria-hidden="true">↘</span></a>
+    </header>
+
+    <main id="home">
+      <section class="hero" aria-labelledby="hero-title">
+        <p class="eyebrow"><span class="status-dot"></span> YOUR ADVENTURE STARTS HERE</p>
+        <h1 id="hero-title">A new world<br>is <span>one click away.</span></h1>
+        <p class="intro">Get the launcher, pick your version, and jump back into the worlds you love.</p>
+
+        <div class="download-panel" id="versions">
+          <div class="panel-heading">
+            <div class="panel-icon" aria-hidden="true">↓</div>
+            <div>
+              <h2>Choose your version</h2>
+              <p>Windows installer <span class="file-pill">.EXE</span></p>
+            </div>
+          </div>
+          <label for="version-select">Launcher version</label>
+          <select id="version-select" disabled aria-describedby="download-status">
+            <option>Loading versions…</option>
+          </select>
+          <a class="download-button is-disabled" id="download-button" aria-disabled="true">
+            <span id="download-label">Download launcher</span>
+            <span aria-hidden="true">↓</span>
+          </a>
+          <p class="download-status" id="download-status" role="status" aria-live="polite">Loading available versions…</p>
+        </div>
+        <p class="safe-note"><span aria-hidden="true">▣</span> Only download files published by the launcher creator.</p>
+      </section>
+
+      <section class="releases" aria-labelledby="releases-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">KEEP EXPLORING</p>
+            <h2 id="releases-title">Available versions</h2>
+          </div>
+          <span class="version-count" id="version-count">0 versions</span>
+        </div>
+        <div class="release-list" id="release-list">
+          <p class="empty-state">No versions have been published yet.</p>
+        </div>
+      </section>
+
+      <section class="feature-row" aria-label="About the launcher">
+        <article class="feature-card">
+          <span class="feature-mark mark-grass" aria-hidden="true"></span>
+          <h3>Pick your build</h3>
+          <p>Choose the launcher version that works for you.</p>
+        </article>
+        <article class="feature-card">
+          <span class="feature-mark mark-stone" aria-hidden="true"></span>
+          <h3>One simple download</h3>
+          <p>Get the Windows installer directly from the creator.</p>
+        </article>
+        <article class="feature-card">
+          <span class="feature-mark mark-gold" aria-hidden="true"></span>
+          <h3>Back to your world</h3>
+          <p>Install, launch, and get back to building.</p>
+        </article>
+      </section>
+    </main>
+
+    <footer>
+      <span>Made for players, by players.</span>
+      <span>Independent project — not affiliated with Mojang or Microsoft.</span>
+    </footer>
+  </body>
+</html>
