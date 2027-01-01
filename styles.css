@@ -17,20 +17,8 @@ html { min-width: 320px; scroll-behavior: smooth; }
 body { margin: 0; min-height: 100vh; color: var(--ink); background: var(--deep); overflow-x: hidden; }
 a { color: inherit; }
 
-.world-scene { position: absolute; z-index: -1; inset: 0 0 auto; height: 760px; overflow: hidden; background: linear-gradient(180deg, #193942 0%, #39736d 48%, #a4b66f 100%); }
-.world-scene::before { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(10, 22, 27, .3), transparent 36%, rgba(12, 24, 21, .22)); }
-.sun { position: absolute; top: 118px; right: 19%; width: 76px; height: 76px; background: #e9d995; box-shadow: 0 0 55px rgba(238, 222, 157, .24); }
-.cloud { position: absolute; width: 150px; height: 24px; background: rgba(227, 236, 204, .13); box-shadow: 28px -22px 0 -3px rgba(227, 236, 204, .13), 70px -22px 0 -3px rgba(227, 236, 204, .13), 92px 0 0 rgba(227, 236, 204, .13); }
-.cloud-one { top: 190px; left: 12%; }
-.cloud-two { top: 270px; right: 14%; transform: scale(.65); }
-.mountain { position: absolute; bottom: 180px; width: 0; height: 0; border-left: 280px solid transparent; border-right: 280px solid transparent; border-bottom: 300px solid rgba(38, 77, 68, .47); }
-.mountain-back { left: 9%; transform: scale(.8); }
-.mountain-front { right: 7%; bottom: 155px; transform: scale(1.05); border-bottom-color: rgba(30, 65, 53, .58); }
-.terrain { position: absolute; inset: auto 0 0; height: 170px; display: flex; align-items: flex-start; }
-.terrain::before { content: ''; position: absolute; inset: 0; background: repeating-linear-gradient(90deg, rgba(9, 21, 17, .18) 0 2px, transparent 2px 80px), linear-gradient(#547d45 0 16px, #4a603a 16px 100%); }
-.terrain span { position: relative; flex: 1; height: 100%; border-top: 4px solid rgba(157, 189, 91, .35); background: linear-gradient(90deg, transparent 0 72%, rgba(15, 28, 20, .09) 72%); }
-.terrain span:nth-child(2), .terrain span:nth-child(4) { margin-top: 28px; }
-.terrain span:nth-child(3) { margin-top: 54px; }
+.world-scene { position: absolute; z-index: -1; inset: 0 0 auto; height: 900px; overflow: hidden; background: var(--deep) url('./assets/world-valley.avif') center 53% / cover no-repeat; }
+.world-scene::before { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(9, 18, 18, .72), rgba(9, 18, 18, .24) 78%), linear-gradient(180deg, rgba(10, 22, 27, .16) 0%, rgba(12, 24, 21, .08) 48%, var(--deep) 100%); }
 
 .topbar, main, footer { position: relative; width: min(1120px, calc(100% - 48px)); margin-inline: auto; }
 .topbar { height: 86px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid rgba(236, 244, 215, .16); }
@@ -94,10 +82,7 @@ footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10
   .feature-row { grid-template-columns: 1fr; gap: 9px; padding-bottom: 48px; }
   .feature-card { min-height: auto; }
   .feature-mark { margin-bottom: 12px; }
-  .mountain { bottom: 110px; transform: scale(.62); transform-origin: bottom left; }
-  .mountain-front { right: -250px; bottom: 105px; transform-origin: bottom right; }
-  .terrain { height: 120px; }
-  .world-scene { height: 690px; }
+  .world-scene { height: 850px; background-position: 55% center; }
   .release-card { flex-direction: column; }
 }
 

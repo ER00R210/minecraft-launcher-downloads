@@ -1,6 +1,6 @@
 # Shader Launcher Downloads
 
-A small static download site for Shader Launcher, a Windows (`.exe`) Minecraft launcher. The page uses a CSS-drawn block landscape and has no build step or runtime dependencies.
+A small static download site for Shader Launcher, a Windows (`.exe`) Minecraft launcher. The scenic background image is stored in `assets/world-valley.avif`; the site has no build step or runtime dependencies.
 
 ## Published version
 
@@ -33,4 +33,4 @@ In the repository, open **Settings → Pages** and set the build and deployment 
 
 ## Customize
 
-Edit the page title and copy in `index.html`; visual styles are in `styles.css`. The website is an independent fan project and is not affiliated with Mojang or Microsoft.
+Edit the page title and copy in `index.html`; visual styles are in `styles.css`. Replace `assets/world-valley.avif` to change the background image. The website is an independent fan project and is not affiliated with Mojang or Microsoft.
